@@ -120,3 +120,4 @@ jupyter notebook notebooks/clinical_ehr_mortality_risk_predictor_pipeline.ipynb
 <!-- Last Maintenance Audit: 2026-12-17 -->
 <!-- Audit Sync: 09:01:31.097439 #17 -->
 <!-- Audit Sync: 09:00:38.536401 #7 -->
+<!-- Audit Sync: 09:00:40.456577 #11 -->
